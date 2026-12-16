@@ -9,6 +9,12 @@ const providers=[
  ['Bing','Alternative web index',q=>bing(q)],
  ['Google News','Public reporting',q=>'https://news.google.com/search?q='+encodeURIComponent(q)],
  ['LinkedIn · public index','Public professional profile candidates',q=>google(q+' site:linkedin.com/in/')],
+ ['Instagram','Public creator and organization pages',q=>google(q+' site:instagram.com')],
+ ['Facebook','Public pages and indexed public content',q=>google(q+' site:facebook.com')],
+ ['TikTok','Public creator content',q=>google(q+' site:tiktok.com')],
+ ['Snapchat','Public creator profiles and content',q=>google(q+' site:snapchat.com')],
+ ['X / Twitter','Public posts and profiles',q=>google(q+' (site:x.com OR site:twitter.com)')],
+ ['YouTube','Public channels and videos',q=>google(q+' site:youtube.com')],
  ['GitHub','Public developer profile candidates',q=>'https://github.com/search?type=users&q='+encodeURIComponent(q)],
  ['Google Scholar','Publications and author candidates',q=>'https://scholar.google.com/scholar?q='+encodeURIComponent(q)],
  ['Official and organization pages','Public organizational references',q=>google(q+' official OR organization OR university')]
