@@ -1,1 +1,4 @@
-# GhostIntel
+# GhostIntel v0.1
+Standalone public-source research PWA. Enable GitHub Pages from Settings → Pages → Deploy from a branch → main / root (public repository or eligible paid private Pages). Serve over HTTPS for install and offline caching. On Samsung Chrome, open the URL then select Add to Home screen / Install app if available.
+
+This version prepares user-initiated search links, not automated result retrieval. Search providers see submitted queries when links are opened. Local notebook stores manually verified public references; no server or analytics. No vehicle database integration, sensitive contact harvesting, or automated social profile dossier. Offline access applies to the interface and notes, not external search. Browser/device testing remains necessary. The hosted version uses an SVG manifest icon.
